@@ -36,6 +36,13 @@ You can get a look at this minimal example: https://github.com/pathwar/pathwar/t
 
 ### Running and testing
 
+1. Install `pathwar.land` cli
+2. Run `pathwar.land hypervisor run mylevel`
+
+**Bonus:** You should try to make your level working out of the box by using standard `docker run` or `docker-compose up` commands.
+
+I.e., `docker run -p 80:80 mylevel`
+
 ### Building
 
 We encourage you to configure (or ask us to configure) automated builds on Docker hub.
