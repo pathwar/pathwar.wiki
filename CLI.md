@@ -8,3 +8,9 @@
 ## Usage
 
 See usage by running `pathwar -h`
+
+## `pwlevel`
+
+`pwlevel` is injected into docker containers when using `pathwar compose` or `pathwar hypervisor` commands.
+
+It is used as an _entrypoint_ that prepares a level in a safe way.
