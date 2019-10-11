@@ -57,4 +57,4 @@ If it's not possible for you, open an issue to describe your constraints so we c
   * https://github.com/pathwar?utf8=%E2%9C%93&q=challenge-+OR+level-&type=source&language=
 * Public challenges (including official, community, WIP):
   * By looking the code for a specific label: https://github.com/search?q=%22land.pathwar.challenge%22&type=Code
-  * By looking for repos with the `pathwar` topic: https://github.com/topics/pathwar
+  * By looking for repos with the `pathwar` topic: https://github.com/topics/pathwar?o=desc&s=updated
