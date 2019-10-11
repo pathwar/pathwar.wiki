@@ -51,7 +51,7 @@ If it's not possible for you, open an issue to describe your constraints so we c
 
 ## Examples
 
-* Official examples: https://github.com/pathwar/pathwar/tree/master/challenge/example/
+* Official template: https://github.com/pathwar/challenge-template
 * Official challenges:
   * https://github.com/pathwar/pathwar/tree/master/challenges/
   * https://github.com/pathwar?utf8=%E2%9C%93&q=challenge-+OR+level-&type=source&language=
