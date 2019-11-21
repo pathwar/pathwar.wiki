@@ -21,7 +21,7 @@ Run:
 2. `make run`
 3. this command starts a `mysql` server within docker and a `pathwar engine server`
 
-## Run `pathwar compose`
+### Run `pathwar compose`
 
 You need to have `docker` and `docker-compose` installed.
 
@@ -43,6 +43,10 @@ moul@fwrz:~ $ pathwar compose ps
 [...]
 ```
 
-## Run `pathwar hypervisor`
+### Run `pathwar hypervisor`
 
-*coming soon*
+*to be defined*
+
+## Pathwar Frontend
+
+*to be defined*
