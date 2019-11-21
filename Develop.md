@@ -19,8 +19,7 @@ note: if you plan to update protobuf files, you will also need `docker`.
 
 ### Run `pathwar compose`
 
-You need to have `docker` and `docker-compose` installed.
-You need to have an account on dockerhub and have it logged via `docker login` command.
+You need to have `docker` and `docker-compose` installed. Also you need to have an account on dockerhub and have it logged via `docker login` command.
 
 ```console
 moul@fwrz:~ $ pathwar compose -h
