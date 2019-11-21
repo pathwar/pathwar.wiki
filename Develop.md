@@ -20,6 +20,7 @@ note: if you plan to update protobuf files, you will also need `docker`.
 ### Run `pathwar compose`
 
 You need to have `docker` and `docker-compose` installed.
+You need to have an account on dockerhub and have it logged via `docker login` command.
 
 ```console
 moul@fwrz:~ $ pathwar compose -h
@@ -31,7 +32,7 @@ SUBCOMMANDS
   up
   ps
   down
-moul@fwrz:~ $ pathwar compose prepare ./go/src/pathwar.land/challenges/web/training-sqli/ > training-sqli-dev.yml
+moul@fwrz:~ $ pathwar compose prepare -prefix=yourdockerhublogin/ ./pathwar/challenges/web/training-sqli/ > training-sqli-dev.yml
 [...]
 moul@fwrz:~ $ pathwar compose up ./training-sqli-dev.yml
 [...]
