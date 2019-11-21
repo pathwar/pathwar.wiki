@@ -2,18 +2,14 @@
 
 ### Install
 
-Requirements:
-
-* `make`
-* `git`
-* `go>=1.13`
-
-Run:
+Requirements: `make`, `git`, `go>=1.13`
 
 1. clone the repo and cd into it
 2. `cd ./go/`
 3. `make install`
 4. this command builds and installs the `pathwar` binary in `$(GOPATH)/bin`; make sure to have `$(GOPATH)/bin` somewhere in your `$PATH`
+
+note: if you plan to update protobuf files, you will also need `docker`.
 
 ### Run `pathwar server` (HTTP+gRPC API)
 
