@@ -36,14 +36,10 @@ SUBCOMMANDS
   ps
   down
 moul@fwrz:~ $ pathwar compose prepare ./go/src/pathwar.land/challenges/web/training-sqli/ > training-sqli-dev.yml
-Building mysql
-Step 1/4 : FROM            mysql:5.7
 [...]
-Successfully built 2e5588856cee
-Successfully tagged pathwar/training-sqli:front
 moul@fwrz:~ $ pathwar compose up ./training-sqli-dev.yml
-Creating network "pwcompose059822231_default" with the default driver
-Creating training-sqli.mysql.2dba5d.default ... error
+[...]
+moul@fwrz:~ $ pathwar compose ps
 [...]
 ```
 
