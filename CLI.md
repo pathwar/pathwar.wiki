@@ -9,8 +9,8 @@
 
 See usage by running `pathwar -h`
 
-## `pwlevel`
+## `pwinit`
 
-`pwlevel` is injected into docker containers when using `pathwar compose` or `pathwar hypervisor` commands.
+`pwinit` is injected into docker containers when using `pathwar compose` or `pathwar agent` commands.
 
-It is used as an _entrypoint_ that prepares a level in a safe way.
+It is used as an _entrypoint_ that prepares a challenge to be compatible with Pathwar engine.
