@@ -1,3 +1,5 @@
+⚠️ _This section is still under construction and may be partially incomplete or outdated. Please open an issue if you need help._ ⚠️
+
 The Pathwar community is decentralized and distributed.
 Our community members are globally located, active both online and in person.
 
