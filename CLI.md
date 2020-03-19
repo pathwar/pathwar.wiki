@@ -25,4 +25,4 @@ Start a challenge from prepared yml file:
 ```pathwar compose up path/to/challenge.yml```
 
 Prepare and start a challenge for local testing:
-```pathwar compose up <(pathwar compose prepare --no-push path/to/challenge)```
+```pathwar compose up --force-recreate <(pathwar compose prepare --no-push path/to/challenge)```
