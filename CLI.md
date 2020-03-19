@@ -16,3 +16,13 @@ See usage by running `pathwar -h`
 `pwinit` is injected into docker containers when using `pathwar compose` or `pathwar agent` commands.
 
 It is used as an _entrypoint_ that prepares a challenge to be compatible with Pathwar engine.
+
+## `pwcompose`
+Prepare a challenge for local testing:
+```pathwar compose prepare --no-push path/to/challenge```
+
+Start a challenge from prepared yml file:
+```pathwar compose up path/to/challenge.yml```
+
+Prepare and start a challenge for local testing:
+```pathwar compose up <(pathwar compose prepare --no-push path/to/challenge)```
