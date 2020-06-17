@@ -22,7 +22,7 @@ note: if you plan to update protobuf files, you will also need `docker`.
 ### Run `pathwar agent`
 
 1. `cd ./go/`
-2. `make local-api`
+2. `make local-agent`
 3. this command starts a default `agent` that will connect to the local api and spawn all the challenge containers
 
 ### Run `pathwar compose`
