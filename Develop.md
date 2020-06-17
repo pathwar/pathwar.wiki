@@ -16,8 +16,14 @@ note: if you plan to update protobuf files, you will also need `docker`.
 ### Run `pathwar server` (HTTP+gRPC API)
 
 1. `cd ./go/`
-2. `make run`
+2. `make local-api`
 3. this command starts a `mysql` server within docker and a `pathwar engine server`
+
+### Run `pathwar agent`
+
+1. `cd ./go/`
+2. `make local-api`
+3. this command starts a default `agent` that will connect to the local api and spawn all the challenge containers
 
 ### Run `pathwar compose`
 
