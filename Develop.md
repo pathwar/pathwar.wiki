@@ -71,6 +71,7 @@ moul@fwrz:~ $ pathwar compose ps
 `echo 0 > /proc/sys/kernel/yama/ptrace_scope`
 
 ### Attach headless server to process
+
 **API**
 
 `dlv attach --headless=true --listen=:2345 --api-version=2 $(ps aux | grep pathwar | grep -v "grep" | grep -v "pathwar.net" | grep api | awk '{ print $2 }')`
@@ -78,3 +79,21 @@ moul@fwrz:~ $ pathwar compose ps
 **Agent**
 
 `dlv attach --headless=true --listen=:2345 --api-version=2 $(ps aux | grep pathwar | grep -v "grep" | grep -v "pathwar.net" | grep agent | awk '{ print $2 }')`
+
+### Configure vscode
+```
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch remote",
+      "type": "go",
+      "request": "attach",
+      "mode": "remote",
+      "port": 2345,
+      "host": "192.168.208.145"
+    }
+  ]
+}
+```
+Replace the ip with the one of the host of the dlv and feel free to use a different port than 2345 (don't forget to have some port in the dlv attach command)
