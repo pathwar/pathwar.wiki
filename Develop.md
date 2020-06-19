@@ -60,9 +60,9 @@ moul@fwrz:~ $ pathwar compose ps
 
 *to be defined*
 
-## Attach dlv debugger
+## Attach Delve debugger
 
-### Install Delve
+### Install dlv
 
 `go get github.com/go-delve/delve/cmd/dlv`
 
@@ -96,4 +96,4 @@ moul@fwrz:~ $ pathwar compose ps
   ]
 }
 ```
-Replace the ip with the one of the host of the dlv and feel free to use a different port than 2345 (don't forget to have some port in the dlv attach command)
+Replace the ip with the one of the host of the dlv and feel free to use a different port than 2345 (don't forget to set the same port in the dlv attach command)
