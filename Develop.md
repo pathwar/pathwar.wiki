@@ -25,6 +25,11 @@ note: if you plan to update protobuf files, you will also need `docker`.
 2. `make local-agent`
 3. this command starts a default `agent` that will connect to the local api and spawn all the challenge containers
 
+### Flush local database
+1. `cd ./go/`
+2. `make mysql.flush`
+3. this command down mysql database and flush it
+
 ### Run `pathwar compose`
 
 You need to have `docker` and `docker-compose` installed. Also you need to have an account on dockerhub and have it logged via `docker login` command.
