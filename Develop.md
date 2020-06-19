@@ -71,8 +71,10 @@ moul@fwrz:~ $ pathwar compose ps
 `echo 0 > /proc/sys/kernel/yama/ptrace_scope`
 
 ### Attach headless server to process
-*API*
+**API**
+
 `dlv attach --headless=true --listen=:2345 --api-version=2 $(ps aux | grep pathwar | grep -v "grep" | grep -v "pathwar.net" | grep api | awk '{ print $2 }')`
 
-*Agent*
+**Agent**
+
 `dlv attach --headless=true --listen=:2345 --api-version=2 $(ps aux | grep pathwar | grep -v "grep" | grep -v "pathwar.net" | grep agent | awk '{ print $2 }')`
