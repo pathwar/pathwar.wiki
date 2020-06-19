@@ -59,3 +59,20 @@ moul@fwrz:~ $ pathwar compose ps
 ## Pathwar Frontend
 
 *to be defined*
+
+## Attach dlv debugger
+
+### Install Delve
+
+`go get github.com/go-delve/delve/cmd/dlv`
+
+### Fix ptrace permission
+
+`echo 0 > /proc/sys/kernel/yama/ptrace_scope`
+
+### Attach headless server to process
+*API*
+`dlv attach --headless=true --listen=:2345 --api-version=2 $(ps aux | grep pathwar | grep -v "grep" | grep -v "pathwar.net" | grep api | awk '{ print $2 }')`
+
+*Agent*
+`dlv attach --headless=true --listen=:2345 --api-version=2 $(ps aux | grep pathwar | grep -v "grep" | grep -v "pathwar.net" | grep agent | awk '{ print $2 }')`
