@@ -70,6 +70,9 @@ moul@fwrz:~ $ pathwar compose ps
 
 `echo 0 > /proc/sys/kernel/yama/ptrace_scope`
 
+### Compile and run api (same for agent) with debug symbols
+`clear; make local-api GO_INSTALL_OPTS='-gcflags="all=-N -l" -v'
+
 ### Attach headless server to process
 
 **API**
